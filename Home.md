@@ -34,7 +34,7 @@ Actualmente nos encontramos en la Fase 1 del desarrollo. En esta etapa estamos c
 
 Nuestro trabajo está siguiendo un desarrollo progresivo, por lo que algunas características todavía están pendientes de implementar.
 
-**¿En qué punto estamos?**
+## ¿En qué punto estamos?
 
 - Definición de los objetivos y funcionalidades del proyecto.
 
@@ -46,7 +46,7 @@ Nuestro trabajo está siguiendo un desarrollo progresivo, por lo que algunas car
 
 - Pruebas iniciales y corrección de errores.
 
-**¿Qué viene después?**
+## ¿Qué viene después?
 
 En las siguientes fases continuaremos ampliando las funcionalidades, mejorando el funcionamiento de la aplicación y realizando las pruebas necesarias hasta alcanzar los objetivos establecidos.
 
