@@ -32,6 +32,8 @@ A nivel de programación, estamos organizando la aplicación mediante clases y m
 ## Estado actual del proyecto
 Actualmente nos encontramos en la Fase 1 del desarrollo. En esta etapa estamos centrados en establecer las bases de la aplicación, definir su estructura y desarrollar las primeras funcionalidades.
 
+Cada miembro del equipo ha desarrollado su propio trabajo en una rama independiente de Git. Posteriormente, entre los cuatro hemos revisado las diferentes propuestas, elegido la que consideramos más adecuada y realizado su integración en la rama principal (main), poniendo en común el trabajo realizado.
+
 Nuestro trabajo está siguiendo un desarrollo progresivo, por lo que algunas características todavía están pendientes de implementar.
 
 ## ¿En qué punto estamos?
